@@ -21,3 +21,9 @@ scripts/node_modules/
 .env
 .env.local
 .env*.local
+
+# macOS Finder duplicates
+*\ 2
+*\ 2.*
+*\ 3
+*\ 3.*
